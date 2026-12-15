@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/:section(login|discover|dashboard|add-content|shelves|playlists|stats|profile)/:rest*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/:creator/:kind(content|series|playlists)/:slug",
+      "destination": "/",
+      "permanent": false
+    }
+  ]
+}
