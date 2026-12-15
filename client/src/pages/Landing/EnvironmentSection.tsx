@@ -1,5 +1,4 @@
 import React from "react";
-import { Link } from "react-router-dom";
 import styles from "./EnvironmentSection.module.css";
 
 const EnvironmentSection = () => {
@@ -38,27 +37,23 @@ const EnvironmentSection = () => {
         />
         <div className={styles.flowEndpointContainer}>
           <div id={styles["discover-endpoint"]} className={styles.flowEndpoint}>
-            <Link to={"/discover"}>
-              <h3
-                id={styles["discover-title"]}
-                className={styles.flowEndpointTitle}
-              >
-                Discover
-              </h3>
-            </Link>
+            <h3
+              id={styles["discover-title"]}
+              className={styles.flowEndpointTitle}
+            >
+              Discover
+            </h3>
             <p className={styles.flowEndpointText}>
               Get personalized recommendations across all kinds of media.
             </p>
           </div>
           <div id={styles["track-endpoint"]} className={styles.flowEndpoint}>
-            <Link to="/stats">
-              <h3
-                id={styles["track-title"]}
-                className={styles.flowEndpointTitle}
-              >
-                Track
-              </h3>
-            </Link>
+            <h3
+              id={styles["track-title"]}
+              className={styles.flowEndpointTitle}
+            >
+              Track
+            </h3>
             <p className={styles.flowEndpointText}>
               See your reading, watching, and listening stats and follow your
               progress.
